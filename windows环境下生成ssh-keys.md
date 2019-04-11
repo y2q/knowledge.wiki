@@ -15,7 +15,7 @@ git config --global user.email "yourname@163.com"
 </pre>  
 5. 生成key
 <pre>
-ssh-keygen -t rsa -C “email@163.com”
+ssh-keygen -t rsa -C “yourname@163.com”
 </pre>
 * 连续按三次回车，这里设置的密码就为空了，并且创建了key。最后得到了两个文件：`id_rsa`和`id_rsa.pub`。
 6. 打开Admin目录进入`.ssh`文件夹，用记事本打开`id_rsa.pub`，复制里面的内容添加到你github或者bitbucket ssh设置里即可
