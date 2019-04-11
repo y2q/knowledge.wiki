@@ -1,2 +1,3 @@
 #### 目录
 * [windows环境下生成ssh keys](https://github.com/y2q/knowledge/wiki/windows%E7%8E%AF%E5%A2%83%E4%B8%8B%E7%94%9F%E6%88%90ssh-keys)
+* [gitlab安装](https://github.com/y2q/knowledge/wiki/gitlab-install)
