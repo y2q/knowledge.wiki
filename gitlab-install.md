@@ -1,4 +1,4 @@
-### 线下安装
+### 线下安装(centos7)
 1. 选择安装源（[清华镜像下载](https://mirrors.tuna.tsinghua.edu.cn/)）,选择gitlab-ce社区版`/gitlab-ce/yum/el7/gitlab-ce-11.9.7-ce.0.el7.x86_64.rpm`
 2. 用终端登录服务器，cd到`/data/gitlab/`目录下，下载安装源用wget
 3. 新建文档`setup-gitlab.sh`并编辑
