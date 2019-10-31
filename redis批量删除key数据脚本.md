@@ -1,0 +1,1 @@
+redis-cli -h {host} -a {password} keys {*keys*} | xargs redis-cli -h {host} -a {password} del
