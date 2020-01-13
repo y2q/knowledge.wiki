@@ -3,3 +3,4 @@
 * [gitlab安装](https://github.com/y2q/knowledge/wiki/gitlab-install)
 * [jenkins安装](https://github.com/y2q/knowledge/wiki/jenkins-install)
 * [docker镜像仓安装](https://github.com/y2q/knowledge/wiki/docker-registry-install)
+* [中国海拔java类](https://github.com/y2q/knowledge/wiki/china-altitude-data)
